@@ -1,1 +1,1 @@
-Welcome to the formeo wiki!
+Application is not wokring properly when i have download the files.. issue is that unable to create clone the column.. and find the solution at http://draggable.github.io/formeo/ which working properly with all features   
